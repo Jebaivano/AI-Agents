@@ -6,3 +6,4 @@ seaborn
 langchain
 langchain-groq
 python-dotenv
+plotly
